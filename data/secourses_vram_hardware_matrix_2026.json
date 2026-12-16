@@ -1,0 +1,56 @@
+{
+  "dataset": "SECourses Local AI Hardware & VRAM Compatibility Matrix (2026)",
+  "author": "Dr. Furkan Gozukara (Ph.D.)",
+  "interactive_finder_url": "https://furkangozukara.com/finder/",
+  "zenodo_doi": "https://doi.org/10.5281/zenodo.25266010",
+  "tiers": [
+    {
+      "vram_tier_gb": "4 GB",
+      "recommended_workloads": "Wan 2.1 Gradio app (slowest block-swapped mode), Whisper small/medium, basic image inference",
+      "key_notes": "Block swapping to system RAM required; expect slower generation speeds.",
+      "guide_url": "https://furkangozukara.com/guides/wan-2-2-local-video-generation-guide/"
+    },
+    {
+      "vram_tier_gb": "6 GB",
+      "recommended_workloads": "SDXL fine-tuning (Kohya block swap), FramePack image-to-video, Ultimate TTS 6 GB preset (streams 22/24 GPT blocks from RAM), Whisper-WebUI batch 2",
+      "key_notes": "Minimum practical tier for local voice cloning, transcription, and low-VRAM LoRA training.",
+      "guide_url": "https://furkangozukara.com/guides/train-lora-on-low-vram-gpu/"
+    },
+    {
+      "vram_tier_gb": "8 GB",
+      "recommended_workloads": "Stable Cascade, FLUX full fine-tuning (8 GB config), Whisper-WebUI batch 4, Qwen Image / FLUX LoRA with offloading",
+      "key_notes": "Entry GPU tier for modern diffusion and speech workflows with offloading.",
+      "guide_url": "https://furkangozukara.com/guides/train-lora-on-low-vram-gpu/"
+    },
+    {
+      "vram_tier_gb": "10-12 GB",
+      "recommended_workloads": "OneTrainer SDXL fine-tuning (10.3 GB config), Whisper-WebUI batch 8, ACE-Step 1.5 XL INT8 ConvRot (8.3 GB peak), ComfyUI quantized video",
+      "key_notes": "Sweet spot for budget RTX 3060 12 GB / RTX 4070 12 GB local AI workstations.",
+      "guide_url": "https://furkangozukara.com/guides/comfyui-1-click-install-sage-attention-windows/"
+    },
+    {
+      "vram_tier_gb": "16 GB",
+      "recommended_workloads": "flux1-dev-bnb-nf4-v2 (14.40 GB peak), Whisper-WebUI batch 16, SeedVR2/FlashVSR+ tiled video upscaling, Qwen Image & FLUX LoRA",
+      "key_notes": "Strong midrange tier (RTX 4060 Ti 16 GB / 4070 Ti Super / 4080 / 5070 Ti / 5080).",
+      "guide_url": "https://furkangozukara.com/guides/kohya-flux-lora-training-settings-vram/"
+    },
+    {
+      "vram_tier_gb": "24 GB",
+      "recommended_workloads": "flux1-dev FP8 (19.33 GB peak), InstantCharacter + LoRA (21.5-22.5 GB), Kohya SDXL Tier 1 (16.3 GB), Wan 2.1/2.2 720p video, FaceFusion 3.5",
+      "key_notes": "Workhorse consumer tier (RTX 3090 / 3090 Ti / 4090) for video, image, and LoRA training.",
+      "guide_url": "https://furkangozukara.com/guides/gpu-benchmarks-rtx-5090-4090-3090-ai-speeds/"
+    },
+    {
+      "vram_tier_gb": "32 GB",
+      "recommended_workloads": "RTX 5090 full-speed presets: Wan 2.1 CausVid (8.4 s/it), LongCat Avatar 3-step (4m 24s), FastH3 Omni 1344x768 (56s), FLUX SRPO NVFP4 (5.7s), Canary-Qwen INT8 (168x real time), FlashVSR+ 4K upscale (1m 45s), Ultimate TTS 32 GB preset",
+      "key_notes": "Flagship consumer GPU tier (RTX 5090) supporting NVFP4, INT8 ConvRot, SageAttention, and fast 4K video upscaling.",
+      "guide_url": "https://furkangozukara.com/guides/gpu-benchmarks-rtx-5090-4090-3090-ai-speeds/"
+    },
+    {
+      "vram_tier_gb": "48-96 GB",
+      "recommended_workloads": "flux1-dev FP16 + FP16 T5 (34.41 GB peak), Kohya FLUX 48 GB Tier 1 (28.2 GB), HunyuanImage 2.1 (5s on RTX 6000 PRO), Multi-GPU / 80 GB A100 FLUX fine-tuning (2.89 s/it)",
+      "key_notes": "Workstation & Cloud GPU tier (RTX A6000 48 GB, L40S 48 GB, A100 80 GB, H100 80 GB, RTX PRO 6000 96 GB) on RunPod, Massed Compute, and SimplePod.",
+      "guide_url": "https://furkangozukara.com/guides/runpod-vs-massed-compute-vs-simplepod/"
+    }
+  ]
+}
