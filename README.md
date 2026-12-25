@@ -10,6 +10,11 @@ Curated by **Dr. Furkan Gözükara, Ph.D.** (Assistant Professor of Computer Eng
 
 > **Interactive Web App:** Filter 88+ local AI apps, 1-click installers, presets, and guides by your exact GPU VRAM at **[furkangozukara.com/finder/](https://furkangozukara.com/finder/)** (also mirrored on [Hugging Face Spaces](https://huggingface.co/spaces/MonsterMMORPG/SECourses-Local-AI-Finder) and [Claude Artifact](https://claude.ai/artifact/Cy53d9MhwfuzrwXMFwzNzE)).
 
+> [!IMPORTANT]
+> **The apps, 1-click installers and VRAM presets measured here are on Patreon:** [ComfyUI installer](https://www.patreon.com/posts/105023709) · [SwarmUI installer and model downloader](https://www.patreon.com/posts/114517862) · [Upscaler Pro](https://www.patreon.com/posts/150202809) · [Musubi Tuner app](https://www.patreon.com/posts/137551634) · **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Not a member, or want to use them in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+
 ---
 
 ## 1. GPU VRAM Compatibility Matrix (4 GB to 96 GB+)
@@ -45,6 +50,23 @@ Measured from real SECourses tutorial runs (full live table on [furkangozukara.c
 | **Local AI Music** | ACE-Step 1.5 XL full song (Torch Compile warm) | RTX 5090 | `20 – 30 s` (`8.3 GB` peak with INT8 ConvRot) |
 | **Face Swap** | FaceFusion 3.5 real-time | RTX 5090 | `60 FPS` |
 
+### Watch the tests and low-VRAM tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=yOj9PYq3XYM"><img src="https://img.youtube.com/vi/yOj9PYq3XYM/maxresdefault.jpg" width="100%" alt="Generate AI Images 2x Faster in ComfyUI and SwarmUI: NVFP4 and CUDA 13 on RTX 50 Explained"></a><br><a href="https://www.youtube.com/watch?v=yOj9PYq3XYM"><b>Generate AI Images 2x Faster in ComfyUI and SwarmUI: NVFP4 and CUDA 13 on RTX 50 Explained</b></a><br><a href="https://furkangozukara.com/videos/make-ai-images-2x-faster-on-rtx-50-gpus-nvfp4-with-cuda-13-in-comfyui/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=XDzspWgnzxI"><img src="https://img.youtube.com/vi/XDzspWgnzxI/maxresdefault.jpg" width="100%" alt="Which FLUX Dev Model Format Is Fastest? GGUF, FP8 Scaled, NVFP4 and BF16 Tested in ComfyUI"></a><br><a href="https://www.youtube.com/watch?v=XDzspWgnzxI"><b>Which FLUX Dev Model Format Is Fastest? GGUF, FP8 Scaled, NVFP4 and BF16 Tested in ComfyUI</b></a><br><a href="https://furkangozukara.com/videos/stop-using-gguf-for-flux-dev-fp8-scaled-and-nvfp4-run-up-to-2x-faster/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=QHa7-HG5cgE"><img src="https://img.youtube.com/vi/QHa7-HG5cgE/maxresdefault.jpg" width="100%" alt="Every AI Video Upscaler Tested and Timed: RelayVSR Takes Gold at 60 Seconds"></a><br><a href="https://www.youtube.com/watch?v=QHa7-HG5cgE"><b>Every AI Video Upscaler Tested and Timed: RelayVSR Takes Gold at 60 Seconds</b></a><br><a href="https://furkangozukara.com/videos/night-race-to-4k-relayvsr-beats-flashvsr-and-seedvr2-on-the-same/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=ezD6QO14kRc"><img src="https://img.youtube.com/vi/ezD6QO14kRc/maxresdefault.jpg" width="100%" alt="How to Train a Z-Image Turbo LoRA on an 8GB GPU With Ostris AI Toolkit (Step by Step)"></a><br><a href="https://www.youtube.com/watch?v=ezD6QO14kRc"><b>How to Train a Z-Image Turbo LoRA on an 8GB GPU With Ostris AI Toolkit (Step by Step)</b></a><br><a href="https://furkangozukara.com/videos/train-an-ai-on-your-own-photos-with-an-8gb-gpu-z-image-turbo-lora/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=djv29eWBBag"><img src="https://img.youtube.com/vi/djv29eWBBag/maxresdefault.jpg" width="100%" alt="Tela C++/CUDA Engine: MiniMax H3 Up to 2x Faster for Text to Video, Image to Video and Avatars"></a><br><a href="https://www.youtube.com/watch?v=djv29eWBBag"><b>Tela C++/CUDA Engine: MiniMax H3 Up to 2x Faster for Text to Video, Image to Video and Avatars</b></a><br><a href="https://furkangozukara.com/videos/tela-c-cuda-engine-minimax-h3-up-to-2x-faster-for-text-to-video-image/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=ptuLL0C72Ms"><img src="https://img.youtube.com/vi/ptuLL0C72Ms/maxresdefault.jpg" width="100%" alt="Old Manual AI Setup vs New 1-Click Installer: CUDA, cuDNN, Python and VS Build Tools on Windows"></a><br><a href="https://www.youtube.com/watch?v=ptuLL0C72Ms"><b>Old Manual AI Setup vs New 1-Click Installer: CUDA, cuDNN, Python and VS Build Tools on Windows</b></a><br><a href="https://furkangozukara.com/videos/stop-installing-cuda-and-python-by-hand-one-click-gets-your-pc-ready/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
 ---
 
 ## 3. Cloud GPU Pricing Snapshot (RunPod vs Massed Compute vs SimplePod)
@@ -79,6 +101,21 @@ Full comparison & reliability notes: [RunPod vs Massed Compute vs SimplePod Guid
 13. [RunPod vs Massed Compute vs SimplePod for AI Compared](https://furkangozukara.com/guides/runpod-vs-massed-compute-vs-simplepod/)
 14. [AI Requirements Installer for Windows & Ubuntu (Python, CUDA 13, cuDNN)](https://furkangozukara.com/guides/ai-requirements-installer-windows-ubuntu/)
 15. [How to Fix CUDA and C++ Build Errors for Python AI Apps on Windows](https://furkangozukara.com/guides/fix-cuda-cpp-build-errors-python-ai-windows/)
+
+### Newer guides with VRAM and speed tests
+
+- [Best Local AI Image Model 2026: 6 Tested on Text, Edits and VRAM](https://furkangozukara.com/guides/best-local-ai-image-model/): Six open image models on 11 poster and photo-edit jobs: seconds, peaks, text errors, side-by-side outputs, a pick per GPU from 8 to 32 GB, free ComfyUI steps.
+- [Best Local AI Video Model 2026: MiniMax H3 vs LTX-2.5 vs Wan 2.2](https://furkangozukara.com/guides/best-local-ai-video-model-minimax-h3-ltx-2-5-wan-2-2/): One photo, one prompt, three models on our RTX 5090: MiniMax H3, LTX-2.5 and Wan 2.2 times, VRAM and frames, picks by VRAM, free ComfyUI and SwarmUI setup.
+- [CUDA Out of Memory in ComfyUI: Fixes by Error Text and Stage](https://furkangozukara.com/guides/fix-cuda-out-of-memory-comfyui-swarmui/): CUDA out of memory in ComfyUI or SwarmUI? Match the error and failing node to its fix, see why --lowvram stopped helping, and what lower VRAM cost in 3 tests.
+- [MiniMax H3 ComfyUI Video Guide: Setup, VRAM and RTX 5090 Tests](https://furkangozukara.com/guides/minimax-h3-comfyui-swarmui-local-video-guide/): MiniMax H3 in ComfyUI or SwarmUI: files, VRAM by card, settings. RTX 5090, 5.2 s clip: 274.4 s stock 20 steps, 68.7 s 8-step preset, 46.9 s Tela Spark.
+- [LTX-2.5 in ComfyUI: Setup, VRAM, Speed, Audio and Low-VRAM Runs](https://furkangozukara.com/guides/ltx-2-5-comfyui-local-video-guide/): LTX-2.5 in ComfyUI: files, setup, enhancer trap, audio to video. RTX 5090: 5 s 1280x704 clip in 40 to 56 s, 23 to 24 s with a new seed; low-VRAM runs.
+- [FLUX 3 Klein ComfyUI and SwarmUI Setup: Files, VRAM, Speed](https://furkangozukara.com/guides/flux-3-klein-comfyui-swarmui-setup/): Run FLUX 3 Klein in ComfyUI or SwarmUI: the right files for 8 to 32 GB, first-test settings, photo edit and layout box steps, and measured GPU timings.
+- [Ideogram 4.6 Dev: Local Setup, VRAM by GPU and Tested Speeds](https://furkangozukara.com/guides/ideogram-4-6-dev-local-setup-vram-speeds/): Run Ideogram 4.6 Dev locally: the right ComfyUI template, SwarmUI steps, what fits 8, 16 and 24 GB GPUs, and RTX 5090 timings with exact settings.
+- [Qwen Image Edit 2511 in ComfyUI: Setup, FP8 vs Int8, Speed](https://furkangozukara.com/guides/qwen-image-edit-comfyui/): Qwen Image Edit 2511 in ComfyUI: setup per install type, fp8mixed vs int8 explained, repeatable seeds, RTX 5090 timings (turbo 6.3 s fp8, 4.3 s int8).
+- [SwarmUI vs ComfyUI: Which to Use and How to Run Them Together](https://furkangozukara.com/guides/swarmui-vs-comfyui/): SwarmUI generates through ComfyUI: same images, a 2% speed gap in our RTX 5090 test. Decision table, setup per install, shared models, multi-GPU, LAN sharing.
+- [Free GPU for ComfyUI on Kaggle (2026): Rules, Setup, Speeds](https://furkangozukara.com/guides/free-gpu-for-comfyui-kaggle/): Kaggle's free T4 x2 quota can run ComfyUI. Its December 2026 rules, notebook-only setup cells with no public link, our measured T4 speeds, and when to rent.
+
+Topic pages: [Cloud GPU Guides: RunPod, Massed Compute, SimplePod, Kaggle](https://furkangozukara.com/topics/cloud-gpu/) · [PC Setup, CUDA and Troubleshooting](https://furkangozukara.com/topics/pc-setup/) · [LoRA and Fine-Tuning Training: Kohya, Musubi Tuner, OneTrainer, AI Toolkit](https://furkangozukara.com/topics/lora-training/)
 
 ---
 
